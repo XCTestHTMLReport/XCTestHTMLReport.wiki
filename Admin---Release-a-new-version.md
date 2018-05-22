@@ -1,5 +1,3 @@
-# Release a new version
-
 ## Steps
 
 Here are the steps to follow to release a new version:
