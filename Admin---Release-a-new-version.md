@@ -1,0 +1,20 @@
+# Release a new version
+
+## Steps
+
+Here are the steps to follow to release a new version:
+
+- Make sure all the PRs are merged to `develop`
+- Bump the version on the `develop` branch
+- Create a PR form `develop` to `master`
+- Merge
+- Create a new release on GitHub
+- Close all the tickets that were released
+- Update the download link and the SHA256 `xchtmlreport.rb` on `master`
+
+## How to get the SHA256
+
+```
+$ wget "https://github.com/TitouanVanBelle/XCTestHTMLReport/archive/1.6.0.tar.gz"
+$ shasum -a 256 1.6.0.tar.gz
+```
