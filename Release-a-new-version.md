@@ -13,6 +13,6 @@ Here are the steps to follow to release a new version:
 ## How to get the SHA256
 
 ```
-$ wget "https://github.com/TitouanVanBelle/XCTestHTMLReport/archive/1.6.0.tar.gz"
-$ shasum -a 256 1.6.0.tar.gz
+$ curl -L "https://github.com/TitouanVanBelle/XCTestHTMLReport/archive/1.6.1.tar.gz" -o 1.6.1.tar.gz"
+$ shasum -a 256 1.6.1.tar.gz
 ```
