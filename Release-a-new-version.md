@@ -4,7 +4,7 @@ Here are the steps to follow to release a new version:
 
 - Make sure all the PRs are merged to `develop`
 - Bump the version on the `develop` branch
-- Create a PR form `develop` to `master`
+- Create a PR from `develop` to `master`
 - Merge
 - Build the `xchtmlreport` binary
 - Zip the `xchtmlreport`
